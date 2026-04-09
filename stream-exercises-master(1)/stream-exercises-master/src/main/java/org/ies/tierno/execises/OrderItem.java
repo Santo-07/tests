@@ -1,0 +1,11 @@
+package org.ies.tierno.execises;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+
+@Data
+@AllArgsConstructor
+public class OrderItem {
+    private int productId;
+    private int quantity;
+}
